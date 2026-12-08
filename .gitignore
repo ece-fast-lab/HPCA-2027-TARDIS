@@ -1,0 +1,21 @@
+out/
+sim/out/
+__pycache__/
+*.pyc
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.wdb
+sw/pci_mem/pci_mem
+build/
+*.ltx
+.Xil/
+bitstream/program_remote_fpga.tcl
+tardis-ae.sudoers
+!data/**/*.log
+sw/exp/env.local.sh
+# recorded runs of the hardware figures stay on the testbed. Only the data of Figures 13 and 14 is in the repository
+/data/*
+!/data/fig13/
+!/data/fig14/
